@@ -124,15 +124,15 @@
     gutter: 0.75em,
     {
       set align(right)
-      v(0.25em)
+      v(0.1em)
       side
-      v(0.25em)
+      v(0.1em)
     },
     if with-line { line(end: (0em, height), stroke: 0.05em) },
     {
-      v(0.25em)
+      v(0.1em)
       content
-      v(0.25em)
+      v(0.1em)
     },
   )
 })
@@ -188,8 +188,8 @@
   desc,
   endnote,
 ) = {
-  v(0.5em)
-  set text(size: 11.5pt)
+  // v(0.5em)
+  set text(size: 10pt)
   grid(
     columns: (45%, 1fr, auto),
     gutter: 0em,
